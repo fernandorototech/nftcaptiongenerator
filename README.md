@@ -1,4 +1,3 @@
-<!-- fallback_nftcaptiongenerator_20261220164951_16640 -->
 
 # nftcaptiongenerator
 
