@@ -6,8 +6,8 @@
 class nftcaptiongenerator {
     constructor(config = {}) {
         this.verbose = config.verbose || false;
-        this.timeout = config.timeout || 30000;
-        this.maxRetries = config.maxRetries || 3;
+        this.timeout = config.timeout ?? 30000;
+        this.maxRetries = config.maxRetries ?? 3;
     }
 
     log(message) {
